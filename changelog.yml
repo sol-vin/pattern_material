@@ -23,9 +23,19 @@ settings:
       title: "\U0001F6E0️ Chores & Tooling"
       bullet: •
 releases:
+- version: 0.1.15
+  date: "2026-12-02"
+  status: active
+  entries:
+  - type: chore
+    description: lock lapis v0.6.0 on 4.8-rc1
+    bullet: •
+    badge: '[DEPS]'
+    hash: eee1510
+    author: Ian Rash
 - version: 0.1.12
   date: "2026-11-21"
-  status: active
+  status: released
   entries:
   - type: fix
     description: add libxml2-dev and -Wl,--undefined-version for Linux shared library
