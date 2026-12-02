@@ -23,9 +23,87 @@ settings:
       title: "\U0001F6E0️ Chores & Tooling"
       bullet: •
 releases:
-- version: 0.1.18
+- version: 0.1.20
   date: "2026-12-02"
   status: active
+  entries:
+  - type: chore
+    description: lock lapis v0.6.0 on 4.8-rc1
+    bullet: •
+    badge: '[DEPS]'
+    hash: eee1510
+    author: Ian Rash
+  - type: feat
+    description: add Android & WebAssembly GDExtension targets, export presets, Makefile
+      targets, and CI/Release pipelines
+    bullet: ✦
+    badge: '[ANDROID,WEB,CI]'
+    hash: 146d062
+    author: Ian Rash
+  - type: chore
+    description: lock lapis 4.8-rc1 (v0.6.41) and fix multiplatform CI/Release Lapis
+      CLI build
+    bullet: •
+    badge: '[CI,DEPS]'
+    hash: c6c7256
+    author: Ian Rash
+  - type: chore
+    description: lock lapis 4.8-rc1 (0.6.34 at 51b40b24)
+    bullet: •
+    badge: '[DEPS]'
+    hash: 65123a7
+    author: Ian Rash
+  - type: chore
+    description: lock lapis 4.8-rc1 (0.6.35 at 44068441)
+    bullet: •
+    badge: '[DEPS]'
+    hash: d7b4ed4
+    author: Ian Rash
+  - type: chore
+    description: lock lapis 4.8-rc1 (0.6.36 at 188a11bf)
+    bullet: •
+    badge: '[DEPS]'
+    hash: 79a5676
+    author: Ian Rash
+- version: 0.1.19
+  date: "2026-12-02"
+  status: released
+  entries:
+  - type: chore
+    description: lock lapis v0.6.0 on 4.8-rc1
+    bullet: •
+    badge: '[DEPS]'
+    hash: eee1510
+    author: Ian Rash
+  - type: feat
+    description: add Android & WebAssembly GDExtension targets, export presets, Makefile
+      targets, and CI/Release pipelines
+    bullet: ✦
+    badge: '[ANDROID,WEB,CI]'
+    hash: 146d062
+    author: Ian Rash
+  - type: chore
+    description: lock lapis 4.8-rc1 (v0.6.41) and fix multiplatform CI/Release Lapis
+      CLI build
+    bullet: •
+    badge: '[CI,DEPS]'
+    hash: c6c7256
+    author: Ian Rash
+  - type: chore
+    description: lock lapis 4.8-rc1 (0.6.34 at 51b40b24)
+    bullet: •
+    badge: '[DEPS]'
+    hash: 65123a7
+    author: Ian Rash
+  - type: chore
+    description: lock lapis 4.8-rc1 (0.6.35 at 44068441)
+    bullet: •
+    badge: '[DEPS]'
+    hash: d7b4ed4
+    author: Ian Rash
+- version: 0.1.18
+  date: "2026-12-02"
+  status: released
   entries:
   - type: chore
     description: lock lapis v0.6.0 on 4.8-rc1
