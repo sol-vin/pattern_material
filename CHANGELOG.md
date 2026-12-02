@@ -1,4 +1,13 @@
 # PATTERN MATERIAL CHANGELOG
+## [0.1.17] - 2026-12-02
+### ✨ Features & Improvements
+- ✦ **[ANDROID,WEB,CI]** add Android & WebAssembly GDExtension targets, export presets, Makefile targets, and CI/Release pipelines ([`146d062`](https://github.com/sol-vin/pattern_material/commit/146d062))
+
+### 🛠️ Chores & Tooling
+- • **[DEPS]** lock lapis v0.6.0 on 4.8-rc1 ([`eee1510`](https://github.com/sol-vin/pattern_material/commit/eee1510))
+- • **[CI,DEPS]** lock lapis 4.8-rc1 (v0.6.41) and fix multiplatform CI/Release Lapis CLI build ([`c6c7256`](https://github.com/sol-vin/pattern_material/commit/c6c7256))
+
+---
 ## [0.1.16] - 2026-12-02
 ### ✨ Features & Improvements
 - ✦ **[ANDROID,WEB,CI]** add Android & WebAssembly GDExtension targets, export presets, Makefile targets, and CI/Release pipelines ([`146d062`](https://github.com/sol-vin/pattern_material/commit/146d062))
