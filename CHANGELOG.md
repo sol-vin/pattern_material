@@ -1,4 +1,18 @@
 # PATTERN MATERIAL CHANGELOG
+## [0.1.23] - 2026-12-17
+### ✨ Features & Improvements
+- ✦ **[ANDROID,WEB,CI]** add Android & WebAssembly GDExtension targets, export presets, Makefile targets, and CI/Release pipelines ([`146d062`](https://github.com/sol-vin/pattern_material/commit/146d062))
+
+### 🛠️ Chores & Tooling
+- • **[DEPS]** lock lapis v0.6.0 on 4.8-rc1 ([`eee1510`](https://github.com/sol-vin/pattern_material/commit/eee1510))
+- • **[CI,DEPS]** lock lapis 4.8-rc1 (v0.6.41) and fix multiplatform CI/Release Lapis CLI build ([`c6c7256`](https://github.com/sol-vin/pattern_material/commit/c6c7256))
+- • **[DEPS]** lock lapis 4.8-rc1 (0.6.34 at 51b40b24) ([`65123a7`](https://github.com/sol-vin/pattern_material/commit/65123a7))
+- • **[DEPS]** lock lapis 4.8-rc1 (0.6.35 at 44068441) ([`d7b4ed4`](https://github.com/sol-vin/pattern_material/commit/d7b4ed4))
+- • **[DEPS,CI]** update lapis to 4.8-rc1 (v0.6.45 / 26befebb) and optimize Linux CI/Release ([`e37fe7e`](https://github.com/sol-vin/pattern_material/commit/e37fe7e))
+- • **[DEPS,SAFETY]** upgrade to Lapis 4.8-stable (v0.7.16 / DeadPointerArmor) and bump to v0.1.21 ([`aab4d8c`](https://github.com/sol-vin/pattern_material/commit/aab4d8c))
+- • sync canonical Lapis 4.8-stable multiplatform addon workflows ([`8aa5771`](https://github.com/sol-vin/pattern_material/commit/8aa5771))
+
+---
 ## [0.1.22] - 2026-12-17
 ### ✨ Features & Improvements
 - ✦ **[ANDROID,WEB,CI]** add Android & WebAssembly GDExtension targets, export presets, Makefile targets, and CI/Release pipelines ([`146d062`](https://github.com/sol-vin/pattern_material/commit/146d062))
