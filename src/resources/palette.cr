@@ -362,7 +362,7 @@ module Palette
     out_col = outline ? resolve(outline) : nil
     unrep_col = unreplaced ? resolve(unreplaced) : nil
 
-    if !material.pointer.null?
+    if material.alive?
       material.call("set_shader_parameter", "fg_color", fg_col)
       material.call("set_shader_parameter", "bg_color", bg_col)
       if oc = out_col
@@ -405,7 +405,7 @@ module Palette
   ) : ThemeColors
     tc = theme(theme_key)
     apply_to(material, tc.fg, tc.bg, tc.outline, tc.unreplaced)
-    if !material.pointer.null?
+    if material.alive?
       material.call("set_shader_parameter", "use_mid_color", use_tritone)
       material.call("set_shader_parameter", "mid_color", tc.mid_color)
     end

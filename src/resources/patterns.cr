@@ -199,9 +199,9 @@ module Patterns
   # Assigns `custom_pattern` on a `ShaderMaterial` using `pattern_replace.gdshader` and returns the resolved resource path.
   def self.apply_to(material : ShaderMaterial, key : String | Symbol) : String
     res_path = path(key)
-    if !material.pointer.null?
-      if tex = texture(key)
-        material.call("set_shader_parameter", "custom_pattern", tex) if !tex.pointer.null?
+    if material.alive?
+      if (tex = texture(key)) && tex.alive?
+        material.call("set_shader_parameter", "custom_pattern", tex)
       end
     end
     res_path

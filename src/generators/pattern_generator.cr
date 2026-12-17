@@ -132,7 +132,7 @@ resource PatternGenerator < ImageTexture do
   # Rasterizes `to_svg` into a `Godot::Image` when running inside Godot.
   def to_image : Image
     img = Godot.create(Image)
-    if !img.pointer.null?
+    if img.alive?
       img.load_svg_from_string(to_svg, 1.0_f64)
     end
     img
@@ -142,9 +142,9 @@ resource PatternGenerator < ImageTexture do
 
   # Rebuilds the in-memory `ImageTexture` from `to_svg` when backed by a live Godot instance.
   def refresh_texture! : Void
-    return if @pointer.null?
+    return unless alive?
     img = to_image
-    if !img.pointer.null?
+    if img.alive?
       set_image(img)
       emit_changed
     end
@@ -166,7 +166,7 @@ resource PatternGenerator < ImageTexture do
   # Assigns this procedural pattern generator to a `ShaderMaterial`'s `custom_pattern` parameter.
   def apply_to(material : ShaderMaterial) : self
     refresh_texture!
-    if !material.pointer.null? && !@pointer.null?
+    if material.alive? && alive?
       material.call("set_shader_parameter", "custom_pattern", self)
     end
     self
@@ -185,7 +185,7 @@ resource PatternGenerator < ImageTexture do
     if path.starts_with?("res://")
       if Godot.editor_hint?
         ps = Godot::ProjectSettings.instance rescue nil
-        if ps && !ps.pointer.null?
+        if ps && ps.alive?
           globalized = ps.globalize_path(path) rescue ""
           return globalized unless globalized.empty?
         end
